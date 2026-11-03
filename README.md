@@ -2,7 +2,11 @@
 
 Three pickers for React Native that share one gesture engine: a ruler-style **wheel** with momentum and snapping, an **analog clock** you set by dragging its hands or scrubbing a time strip, and a circular **duration dial**. Drawn with Skia, animated with Reanimated on the UI thread, with haptic ticks, controlled or uncontrolled values, and screen-reader adjustable actions.
 
-https://github.com/user-attachments/assets/REPLACE-WITH-UPLOADED-DEMO
+
+
+https://github.com/user-attachments/assets/baedec89-fdfc-4726-b450-1e7a13b8ffe5
+
+
 
 _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
 
