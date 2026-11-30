@@ -13,13 +13,13 @@ _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/d
 ## Install
 
 ```bash
-npm install rn-pickers @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
+npm install @asaddevworld/pickers @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
 ```
 
 With Expo:
 
 ```bash
-npx expo install rn-pickers @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
+npx expo install @asaddevworld/pickers @shopify/react-native-skia react-native-reanimated react-native-worklets react-native-gesture-handler
 ```
 
 Requires React Native 0.76 or newer, Skia 2, Reanimated 4, and Gesture Handler 3, with `GestureHandlerRootView` at the root of the app.
@@ -27,7 +27,7 @@ Requires React Native 0.76 or newer, Skia 2, Reanimated 4, and Gesture Handler 3
 ## Usage
 
 ```tsx
-import { WheelPicker, ClockPicker, DurationDial } from 'rn-pickers';
+import { WheelPicker, ClockPicker, DurationDial } from '@asaddevworld/pickers';
 
 <WheelPicker value={weight} min={30} max={200} step={1} majorEvery={10} unit="kg" onChangeEnd={setWeight} />
 
