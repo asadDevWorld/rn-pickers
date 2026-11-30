@@ -13,7 +13,7 @@ import {
   formatClock,
   type ClockTime,
   type HapticsCallback,
-} from 'rn-pickers';
+} from '@asaddevworld/pickers';
 
 const colors = {
   bg: '#0F1115',
