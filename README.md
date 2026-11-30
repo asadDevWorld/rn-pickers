@@ -1,14 +1,16 @@
 # rn-pickers
 
+[![npm](https://img.shields.io/npm/v/@asaddevworld/pickers)](https://www.npmjs.com/package/@asaddevworld/pickers)
+
 Three pickers for React Native that share one gesture engine: a ruler-style **wheel** with momentum and snapping, an **analog clock** you set by dragging its hands or scrubbing a time strip, and a circular **duration dial**. Drawn with Skia, animated with Reanimated on the UI thread, with haptic ticks, controlled or uncontrolled values, and screen-reader adjustable actions.
 
 
 
-https://github.com/user-attachments/assets/baedec89-fdfc-4726-b450-1e7a13b8ffe5
+<a href="https://github.com/asadDevWorld/rn-pickers/blob/main/docs/demo.mp4"><img src="https://raw.githubusercontent.com/asadDevWorld/rn-pickers/main/docs/demo.gif" width="300" alt="rn-pickers demo" /></a>
 
 
 
-_Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
+_Demo recorded on the iOS Simulator from the example app, shown at 2x speed. Full video: [docs/demo.mp4](docs/demo.mp4)._
 
 ## Install
 
