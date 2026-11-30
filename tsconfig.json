@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "paths": {
-      "rn-pickers": ["./src/index"]
+      "@asaddevworld/pickers": ["./src/index"]
     },
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,
