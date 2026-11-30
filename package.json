@@ -1,5 +1,5 @@
 {
-  "name": "rn-pickers",
+  "name": "@asaddevworld/pickers",
   "version": "0.1.0",
   "description": "Wheel, analog clock and circular duration pickers for React Native, built on one gesture engine with Reanimated and Skia",
   "main": "./lib/module/index.js",
@@ -65,7 +65,8 @@
   },
   "homepage": "https://github.com/asadDevWorld/rn-pickers#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
